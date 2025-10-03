@@ -1,0 +1,18 @@
+name: uVanish
+version: '${project.version}'
+main: me.chips.dev.Main
+api-version: '1.8'
+commands:
+  vanish:
+    description: Toggle vanish mode
+    usage: /<command> [player]
+    permission: uvanish.use
+  reloadvanish:
+    description: Reload the uVanish configuration
+    usage: /<command>
+    permission: uvanish.reload
+    permission-message: "&cYou do not have permission to use this command."
+  nick:
+    description: Toggle nickname mode
+    usage: /<command> [name]
+    permission: uvanish.nick

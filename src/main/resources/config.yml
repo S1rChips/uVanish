@@ -1,0 +1,10 @@
+# uVanish Configuration File
+# For more information, visit: https://github.com/S1rChips/uVanish
+
+messages:
+  vanish: "&cYou are now vanish."
+  unvanish: "&aYou are no longer in vanish."
+  no-permission: "&cYou do not have permission to use this command."
+  player_not_found: "&cPlayer not found."
+  nick: "&eYou are now nicked as &f%name%&e."
+  unnick: "&eYou are no longer nicked."
